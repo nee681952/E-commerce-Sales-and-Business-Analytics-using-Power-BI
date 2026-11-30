@@ -112,7 +112,7 @@ The analysis provides insights into:
 
 ### Operations & Delivery
 
-![Operations & Delivery](Operations_and_Delivery.png)
+![Operations & Delivery](Operations_and_Delivery.jpg)
 
 Files:
 1. customers.csv - 100 customers
