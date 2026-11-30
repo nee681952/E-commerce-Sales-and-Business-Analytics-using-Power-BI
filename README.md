@@ -100,19 +100,19 @@ The analysis provides insights into:
 
 ### Sales & Profit Analysis
 
-<img width="2075" height="1200" alt="Sales_and_Profit_Analysis" src="https://github.com/user-attachments/assets/33e2f510-a848-4475-b544-3d546d0a9c66" />
+![Sales & Profit Analysis](Sales_and_Profit_Analysis.jpg)
 
 ### Customer Insights
 
-<img width="1998" height="1124" alt="Customer_Insights" src="https://github.com/user-attachments/assets/aa2422b0-7bff-47da-a88f-d867334c9577" />
+![Customer Insights](Customer_Insights.jpg)
 
 ### Product Performance
 
-<img width="2075" height="1200" alt="Product_Performance" src="https://github.com/user-attachments/assets/6b3bbfd0-b4a3-438b-9a7f-fbf45a23d778" />
+![Product Performance](Product_Performance.jpg)
 
 ### Operations & Delivery
 
-<img width="2075" height="1200" alt="Operations_and_Delivery" src="https://github.com/user-attachments/assets/4f4f83dc-ecf1-4f39-85fb-407791148e9d" />
+![Operations & Delivery](Operations_and_Delivery.png)
 
 Files:
 1. customers.csv - 100 customers
