@@ -96,7 +96,6 @@ The analysis provides insights into:
 
 ### Executive Overview
 
-<img width="2075" height="1200" alt="Executive_Overview" src="https://github.com/user-attachments/assets/c05694d4-cba9-4624-bb7a-346a0467a4c0" />
 
 ### Sales & Profit Analysis
 
