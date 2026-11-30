@@ -96,6 +96,7 @@ The analysis provides insights into:
 
 ### Executive Overview
 
+![Executive_Overview](Executive_Overview.jpg)
 
 ### Sales & Profit Analysis
 
